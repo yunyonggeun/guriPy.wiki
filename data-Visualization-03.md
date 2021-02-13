@@ -1,1 +1,0 @@
-test![링크된 이미지](https://brunch.co.kr/@dimension-value/1)
